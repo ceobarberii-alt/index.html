@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbearia do Parque</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --gold: #d4af37;
+    --dark: #0f0f0f;
+    --card: #1a1a1a;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: var(--dark);
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    padding: 30px;
+    text-align: center;
+}
+
+h1 span {
+    color: var(--gold);
+}
+
+/* SERVICES */
+.services {
+    padding: 20px;
+}
+
+.service {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom: 1px solid #222;
+}
+
+/* BOTÃO WHATSAPP FIXO */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* MENU FIXO */
+.navbar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #111;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.navbar a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Barbearia <span>do Parque</span></h1>
+    <p>Padrão CEO 🔥</p>
+</header>
+
+<div class="services">
+
+    <div class="service">
+        <span>Corte</span>
+        <span>R$50</span>
+    </div>
+
+    <div class="service">
+        <span>Freestyle</span>
+        <span>+R$10</span>
+    </div>
+
+    <div class="service">
+        <span>Barba</span>
+        <span>R$45</span>
+    </div>
+
+    <div class="service">
+        <span>Corte + Barba</span>
+        <span>R$95</span>
+    </div>
+
+    <div class="service">
+        <span>Pezinho</span>
+        <span>R$20</span>
+    </div>
+
+</div>
+
+<!-- BOTÃO FLUTUANTE -->
+<a class="whatsapp-btn" href="https://wa.me/5511914970979?text=Quero%20agendar%20um%20horário">
+    📲 Agendar
+</a>
+
+<!-- MENU APP -->
+<div class="navbar">
+    <a href="#">Início</a>
+    <a href="#">Serviços</a>
+    <a href="#">Perfil</a>
+</div>
+
+</body>
+</html>
